@@ -1,12 +1,12 @@
 pkgname=powershell
-pkgver=7.6.6
+pkgver=7.6.9
 pkgrel=1
 pkgdesc="A cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework"
 license=('custom')
 arch=('aarch64')
 url="https://github.com/PowerShell/PowerShell"
 source=("https://github.com/PowerShell/PowerShell/releases/download/v${pkgver}/powershell-${pkgver}-linux-arm64.tar.gz")
-sha512sums=('3d184b33803842310f97311773e7b5977a55319b56b46d995d2bb803f1f9bcb3c43adedb9b5654c7a11a5089e2f1f8b0bf6d7124dbe0ecbbbca1d58352d54b21')
+sha512sums=('5cee9f012d51a608869821ce6ec98e5e7464752f8408e8657bd5edd7cb29ab28a8ecba9847178e39ae5f5d8225a29ff7e135ede5baa9f366d84b2b3a493f97df')
 
 package() {
     mkdir -p "$pkgdir/opt/${pkgname}" "$pkgdir/usr/bin"

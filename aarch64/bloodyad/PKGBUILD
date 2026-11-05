@@ -3,7 +3,7 @@
 
 pkgname=bloodyad
 _pyver=3.14
-pkgver=2.5.5
+pkgver=2.5.7
 pkgrel=1
 pkgdesc='An Active Directory Privilege Escalation Framework.'
 arch=('any')
@@ -13,7 +13,7 @@ license=('GPL3')
 depends=('impacket')
 makedepends=('git')
 source=("git+https://github.com/CravateRouge/$pkgname.git#tag=v${pkgver}")
-sha512sums=('34260ad648c5534f9d7d2375f9299dd1dad7c88f8c4fd460404f963fd12c2d17cf3f01a833c206c766fb9431ed2728f91f0eee93a40d603d58cb1793938272bf')
+sha512sums=('d59b58dc6a326c89154405a7780c4949ed707118479e5841305f072296430761f2626eae6ffe7a011ffd339b9894676b3987c544b8629dfdb4ea950bac4d3648')
 
 build() {
     cd $pkgname
