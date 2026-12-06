@@ -1,0 +1,81 @@
+_upstream=proxmark3
+pkgname=proxmark5
+pkgver=4.23346.r1378.gfed4cec
+pkgrel=1
+pkgdesc='RRG Proxmark5 client with pm5 launcher (client only)'
+arch=('x86_64' 'aarch64')
+url='https://github.com/RfidResearchGroup/proxmark3'
+license=('GPL-3.0-or-later')
+
+provides=('proxmark3')
+conflicts=('proxmark3')
+
+depends=(
+  'readline'
+  'bzip2'
+  'lz4'
+  'zlib'
+  'python'
+  'gd'
+)
+
+makedepends=(
+  'cmake'
+  'pkgconf'
+  'git'
+)
+
+source=("${_upstream}::git+https://github.com/RfidResearchGroup/proxmark3.git#branch=master")
+sha256sums=('SKIP')
+
+pkgver() {
+  cd "${srcdir}/${_upstream}"
+
+  local version
+  version=$(git describe --tags --long --abbrev=7 2>/dev/null) || \
+    version="r$(git rev-parse --short=7 HEAD)"
+
+  printf '%s\n' "${version}" | sed -E 's/^v//; s/-([0-9]+)-g/.r\1.g/'
+}
+
+prepare() {
+  cd "${srcdir}/${_upstream}"
+
+  # Do not treat compiler warnings as fatal errors.
+  sed -i \
+    's/target_compile_options(proxmark3 PUBLIC -Wall -Werror/target_compile_options(proxmark3 PUBLIC -Wall/' \
+    client/CMakeLists.txt
+}
+
+build() {
+  cmake -S "${srcdir}/${_upstream}" \
+        -B "${srcdir}/${_upstream}/build" \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -DBUILD_FIRMWARE=OFF \
+    -DPLATFORM=PM5 \
+    -DSKIPQT=1 \
+    -DSKIPBT=1
+
+  cmake --build "${srcdir}/${_upstream}/build" --parallel
+}
+
+package() {
+  # Install the client and its supporting resources.
+  DESTDIR="${pkgdir}" \
+    cmake --install "${srcdir}/${_upstream}/build"
+
+  # Install the upstream launcher under the pm5 command.
+  install -Dm755 \
+    "${srcdir}/${_upstream}/pm3" \
+    "${pkgdir}/usr/bin/pm5"
+
+  # Change the launcher's basename detection from pm3 to pm5.
+  sed -i 's/SCRIPT" = "pm3"/SCRIPT" = "pm5"/' \
+    "${pkgdir}/usr/bin/pm5"
+
+  # License.
+  install -Dm644 \
+    "${srcdir}/${_upstream}/LICENSE.txt" \
+    "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+}

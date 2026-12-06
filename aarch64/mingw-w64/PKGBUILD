@@ -1,8 +1,8 @@
 # Use apt-get install --download-only mingw-w64 from ubuntu:devel and look at /var/cache/apt/archives to get the .deb files
 
 pkgname=mingw-w64
-pkgver=13.0.0
-pkgrel=4
+pkgver=14.0.0
+pkgrel=1
 pkgdesc='Cross GCC for the MinGW-w64 cross-compiler'
 arch=('aarch64')
 url='https://gcc.gnu.org'
@@ -11,39 +11,40 @@ provides=('mingw-w64-gcc' 'mingw-w64-binutils')
 conflicts=('mingw-w64-gcc' 'mingw-w64-binutils')
 replaces=('mingw-w64-gcc' 'mingw-w64-binutils')
 source=(
-    "binutils-common_2.46-3ubuntu2_arm64.deb"
-    "binutils-mingw-w64-base_2.45.90.20260125-1ubuntu1+13.3_arm64.deb"
-    "binutils-mingw-w64-i686_2.45.90.20260125-1ubuntu1+13.3_arm64.deb"
-    "binutils-mingw-w64-x86-64_2.45.90.20260125-1ubuntu1+13.3_arm64.deb"
-    "gcc-mingw-w64_13.2.0-6ubuntu1+26.1_all.deb"
-    "gcc-mingw-w64-base_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "gcc-mingw-w64-i686_13.2.0-6ubuntu1+26.1_all.deb"
-    "gcc-mingw-w64-i686-posix_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "gcc-mingw-w64-i686-posix-runtime_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "gcc-mingw-w64-i686-win32_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "gcc-mingw-w64-i686-win32-runtime_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "gcc-mingw-w64-x86-64_13.2.0-6ubuntu1+26.1_all.deb"
-    "gcc-mingw-w64-x86-64-posix_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "gcc-mingw-w64-x86-64-posix-runtime_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "gcc-mingw-w64-x86-64-win32_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "gcc-mingw-w64-x86-64-win32-runtime_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "g++-mingw-w64_13.2.0-6ubuntu1+26.1_all.deb"
-    "g++-mingw-w64-i686_13.2.0-6ubuntu1+26.1_all.deb"
-    "g++-mingw-w64-i686-posix_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "g++-mingw-w64-i686-win32_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "g++-mingw-w64-x86-64_13.2.0-6ubuntu1+26.1_all.deb"
-    "g++-mingw-w64-x86-64-posix_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "g++-mingw-w64-x86-64-win32_13.2.0-6ubuntu1+26.1_arm64.deb"
-    "libisl23_0.27-1build1_arm64.deb"
+    "binutils-common_2.47.50.20261120-1ubuntu1_arm64.deb"
+    "binutils-mingw-w64-base_2.47-6ubuntu1+13.3build1_arm64.deb"
+    "binutils-mingw-w64-i686_2.47-6ubuntu1+13.3build1_arm64.deb"
+    "binutils-mingw-w64-x86-64_2.47-6ubuntu1+13.3build1_arm64.deb"
+    "gcc-mingw-w64_16.2.0-3ubuntu1+29ubuntu3_all.deb"
+    "gcc-mingw-w64-base_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "gcc-mingw-w64-i686_16.2.0-3ubuntu1+29ubuntu3_all.deb"
+    "gcc-mingw-w64-i686-posix_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "gcc-mingw-w64-i686-posix-runtime_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "gcc-mingw-w64-i686-win32_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "gcc-mingw-w64-i686-win32-runtime_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "gcc-mingw-w64-x86-64_16.2.0-3ubuntu1+29ubuntu3_all.deb"
+    "gcc-mingw-w64-x86-64-posix_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "gcc-mingw-w64-x86-64-posix-runtime_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "gcc-mingw-w64-x86-64-win32_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "gcc-mingw-w64-x86-64-win32-runtime_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "g++-mingw-w64_16.2.0-3ubuntu1+29ubuntu3_all.deb"
+    "g++-mingw-w64-i686_16.2.0-3ubuntu1+29ubuntu3_all.deb"
+    "g++-mingw-w64-i686-posix_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "g++-mingw-w64-i686-win32_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "g++-mingw-w64-x86-64_16.2.0-3ubuntu1+29ubuntu3_all.deb"
+    "g++-mingw-w64-x86-64-posix_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "g++-mingw-w64-x86-64-win32_16.2.0-3ubuntu1+29ubuntu3_arm64.deb"
+    "libgmp10_2%3a6.3.0+dfsg-5ubuntu2_arm64.deb"
+    "libisl23_0.28-1_arm64.deb"
     "libmpc3_1.3.1-3_arm64.deb"
     "libmpfr6_4.2.2-3_arm64.deb"
-    "mingw-w64_13.0.0-2ubuntu1_all.deb"
-    "mingw-w64-common_13.0.0-2ubuntu1_all.deb"
-    "mingw-w64-i686-dev_13.0.0-2ubuntu1_all.deb"
-    "mingw-w64-x86-64-dev_13.0.0-2ubuntu1_all.deb"
+    "mingw-w64_14.0.0-1_all.deb"
+    "mingw-w64-common_14.0.0-1_all.deb"
+    "mingw-w64-i686-dev_14.0.0-1_all.deb"
+    "mingw-w64-x86-64-dev_14.0.0-1_all.deb"
 )
 sha512sums=(
-    'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP'
+    'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP'
 )
 
 _extract_deb() {

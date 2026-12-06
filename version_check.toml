@@ -175,3 +175,11 @@ source = "github"
 github = "joernio/joern"
 use_latest_release = true
 prefix = "v"
+
+[proxmark5]
+source = "github"
+github = "rfidresearchgroup/proxmark3"
+
+[whad]
+source = "github"
+github = "whad-team/whad-client"

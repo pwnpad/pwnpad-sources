@@ -1,7 +1,7 @@
 # Maintainer: Leonard Janis König < ljrk at ljrk dot org >
 # Maintainer: Noor Christensen <archlinux_AT_technopragmatics_DOT_org>
 pkgname=joern
-pkgver=4.0.674
+pkgver=4.0.702
 pkgrel=1
 pkgdesc="The Bug Hunter's Workbench"
 arch=('x86_64' 'aarch64')
@@ -15,7 +15,7 @@ optdepends=(
 	'zlib: for csharpsrc2cpg frontend support (C# and .NET)'
 )
 source_aarch64=("https://github.com/joernio/joern/releases/download/v${pkgver}/joern-cli-linux-arm64.zip")
-sha256sums_aarch64=('4d08a88b059522c87c7ba4425de1abeebfd1486fa3f67fa48f174a0c61cff73b')
+sha256sums_aarch64=('f2ba99976743124dd4c7376ce49d60ccbb00efbb3dd1f49aa64a9dab292a6a6a')
 
 package() {
 	case "$CARCH" in

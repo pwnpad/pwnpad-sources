@@ -1,0 +1,71 @@
+pkgname=whad
+pkgver=1.2.18
+pkgrel=1
+_strenum_ver=0.4.15
+
+pkgdesc='Wireless HAcking Devices client and command-line tools'
+arch=('any')
+url='https://github.com/whad-team/whad-client'
+license=('MIT')
+
+depends=(
+  'python'
+  'python-protobuf'
+  'python-scapy'
+  'python-pyserial'
+  'python-pycryptodomex'
+  'python-pyusb'
+  'python-cryptography'
+  'python-prompt_toolkit'
+  'python-hexdump'
+  'python-pynput'
+  'python-requests'
+  'python-distro'
+  'python-websockets'
+  'python-packaging'
+)
+
+makedepends=(
+  'python-build'
+  'python-installer'
+  'python-setuptools'
+  'python-wheel'
+)
+
+source=(
+  "whad-${pkgver}.tar.gz::https://files.pythonhosted.org/packages/source/w/whad/whad-${pkgver}.tar.gz"
+  "StrEnum-${_strenum_ver}-py3-none-any.whl::https://files.pythonhosted.org/packages/81/69/297302c5f5f59c862faa31e6cb9a4cd74721cd1e052b38e464c5b402df8b/StrEnum-${_strenum_ver}-py3-none-any.whl"
+)
+
+sha256sums=(
+  '21911d47674fff0c83592424a84556414504af552472b4b7f87dd39df947688d'
+  'a30cda4af7cc6b5bf52c8055bc4bf4b2b6b14a93b574626da33df53cf7740659'
+)
+
+build() {
+  cd "${srcdir}/whad-${pkgver}"
+
+  python -m build --wheel --no-isolation
+}
+
+package() {
+  cd "${srcdir}/whad-${pkgver}"
+
+  # Install WHAD Python package and console scripts.
+  python -m installer --destdir="${pkgdir}" dist/*.whl
+
+  # Install StrEnum runtime dependency.
+  python -m installer --destdir="${pkgdir}" \
+    "${srcdir}/StrEnum-${_strenum_ver}-py3-none-any.whl"
+
+  # Remove firmware installation/flashing utility.
+  rm -f "${pkgdir}/usr/bin/winstall"
+
+  # Make wup an actual symlink to whadup.
+  rm -f "${pkgdir}/usr/bin/wup"
+  ln -s whadup "${pkgdir}/usr/bin/wup"
+
+  # License.
+  install -Dm644 LICENSE \
+    "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+}

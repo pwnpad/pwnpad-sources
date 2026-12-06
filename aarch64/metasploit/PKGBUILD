@@ -6,7 +6,7 @@
 # https://gitlab.archlinux.org/archlinux/packaging/packages/metasploit/-/blob/main/PKGBUILD?ref_type=heads
 
 pkgname=metasploit
-pkgver=6.5.9
+pkgver=6.5.14
 pkgrel=1
 pkgdesc='Advanced open-source platform for developing, testing, and using exploit code'
 url='https://www.metasploit.com/'
@@ -26,7 +26,7 @@ depends=(
 )
 options=('!strip' '!debug' '!emptydirs')
 source=(git+https://github.com/rapid7/metasploit-framework.git#tag=${pkgver})
-sha512sums=('57ac650652d5a6a0921161c857b87e6996e255e166a7e62c463d9fae91bf467ffb4fca1a0191a40f9a4596dbbf75a0eaa256717627ed02c3a0b020654d73d51c')
+sha512sums=('30fb65484754a88a5fdc4e32f2b5a02943afb17ecef092305f100406d07c03110515adbdbe81e2d8ee8bbe16d2a594182d949c13ca1e3e6c9c12226a739fbc80')
 
 prepare() {
   cd ${pkgname}-framework

@@ -13,11 +13,11 @@
       "url": "https://github.com/pwnpad/aircrack-ng/commit/860f794aa9be5372bbe12ddb652ddf829ac06b36"
     },
     "angr": {
-      "version": "10.0.5",
-      "gitref": "refs/tags/v10.0.5",
-      "revision": "b91f6d10ac061b8f4f130f8986a07caa1547794f",
-      "url": "https://github.com/angr/angr/releases/tag/v10.0.5",
-      "revision_creation_time": "2026-10-22T18:13:04Z"
+      "version": "10.0.8",
+      "gitref": "refs/tags/v10.0.8",
+      "revision": "dc18f37952ee266b76187638164753307591637b",
+      "url": "https://github.com/angr/angr/releases/tag/v10.0.8",
+      "revision_creation_time": "2026-12-01T17:48:30Z"
     },
     "autopsy": {
       "version": "4.23.0",
@@ -25,12 +25,12 @@
       "url": "https://github.com/sleuthkit/autopsy/releases/tag/autopsy-4.23.0"
     },
     "bloodhound": {
-      "version": "9.6.0",
-      "gitref": "refs/tags/upstream/9.6.0",
-      "revision": "10792c6489453243de6fe8c3f47fc58a539f954b",
-      "url": "https://gitlab.com/kalilinux/packages/bloodhound/-/tags/upstream/9.6.0",
-      "creation_time": "2026-08-21T08:00:28.000Z",
-      "revision_creation_time": "2026-08-21T09:55:57.000+02:00"
+      "version": "9.10.1",
+      "gitref": "refs/tags/upstream/9.10.1",
+      "revision": "1fee9735ad25bf083affd823e28ff64084805bd8",
+      "url": "https://gitlab.com/kalilinux/packages/bloodhound/-/tags/upstream/9.10.1",
+      "creation_time": "2026-11-24T10:29:28.000Z",
+      "revision_creation_time": "2026-11-24T11:25:29.000+01:00"
     },
     "bloodyad": {
       "version": "2.5.7",
@@ -44,14 +44,14 @@
       "url": "https://github.com/MEhrn00/donut/releases/tag/v2.0.0"
     },
     "feroxbuster": {
-      "version": "2.13.1",
-      "gitref": "refs/tags/v2.13.1",
-      "revision": "aa8e1335801e91d98ce0d4fd148c2159a667a83b",
-      "url": "https://github.com/epi052/feroxbuster/releases/tag/v2.13.1"
+      "version": "2.14.0",
+      "gitref": "refs/tags/v2.14.0",
+      "revision": "f89b6c6d305421d7b29e26997960317e64c64dae",
+      "url": "https://github.com/epi052/feroxbuster/releases/tag/v2.14.0"
     },
     "glibc": {
-      "version": "2.44-1ubuntu1",
-      "url": "https://packages.ubuntu.com/stonking/glibc"
+      "version": "2.44-1ubuntu3",
+      "url": "https://packages.ubuntu.com/tenacious/glibc"
     },
     "hangover": {
       "version": "11.16",
@@ -60,16 +60,16 @@
       "creation_time": "2026-08-30T19:39:12Z"
     },
     "joern": {
-      "version": "4.0.674",
-      "gitref": "refs/tags/v4.0.674",
-      "url": "https://github.com/joernio/joern/releases/tag/v4.0.674",
-      "creation_time": "2026-11-05T08:00:44Z"
+      "version": "4.0.702",
+      "gitref": "refs/tags/v4.0.702",
+      "url": "https://github.com/joernio/joern/releases/tag/v4.0.702",
+      "creation_time": "2026-12-06T08:17:26Z"
     },
     "john": {
-      "version": "20261104.181647",
-      "revision": "37bebbe4b6442c8dd3888e5848ef062c0783e9f3",
-      "url": "https://github.com/openwall/john/commit/37bebbe4b6442c8dd3888e5848ef062c0783e9f3",
-      "revision_creation_time": "2026-11-04T18:16:47Z"
+      "version": "20261202.105415",
+      "revision": "a83fc6f5a6a47293cb0eeb9d2ed15f66beafc5a3",
+      "url": "https://github.com/openwall/john/commit/a83fc6f5a6a47293cb0eeb9d2ed15f66beafc5a3",
+      "revision_creation_time": "2026-12-02T10:54:15Z"
     },
     "lib32-gcc-libs": {
       "version": "15.2.1",
@@ -88,23 +88,24 @@
       "url": "https://archlinux.org/packages/core/x86_64/glibc/"
     },
     "ligolo-ng": {
-      "version": "0.9.1",
-      "gitref": "refs/tags/v0.9.1",
-      "url": "https://github.com/nicocha30/ligolo-ng/releases/tag/v0.9.1"
+      "version": "0.9.3",
+      "gitref": "refs/tags/v0.9.3",
+      "url": "https://github.com/nicocha30/ligolo-ng/releases/tag/v0.9.3",
+      "creation_time": "2026-12-04T13:37:51Z"
     },
     "metasploit": {
-      "version": "6.5.9",
-      "gitref": "refs/tags/6.5.9",
-      "revision": "325ed80f5137c37d4b0b785721e1d1f8c76cca00",
-      "url": "https://github.com/rapid7/metasploit-framework/releases/tag/6.5.9",
-      "revision_creation_time": "2026-11-05T08:52:46Z"
+      "version": "6.5.14",
+      "gitref": "refs/tags/6.5.14",
+      "revision": "8c48123e24cfe3db051b70715039cb29c9e6501d",
+      "url": "https://github.com/rapid7/metasploit-framework/releases/tag/6.5.14",
+      "revision_creation_time": "2026-12-03T12:44:16Z"
     },
     "mingw-w64": {
-      "version": "13.0.0ubuntu1",
-      "url": "https://packages.ubuntu.com/resolute/mingw-w64"
+      "version": "14.0.0",
+      "url": "https://packages.ubuntu.com/tenacious/mingw-w64"
     },
     "nessus": {
-      "version": "10.12.6"
+      "version": "10.12.7"
     },
     "netexec": {
       "version": "1.5.1",
@@ -124,16 +125,22 @@
       "version": "23.26"
     },
     "powershell": {
-      "version": "7.6.9",
-      "gitref": "refs/tags/v7.6.9",
-      "url": "https://github.com/PowerShell/PowerShell/releases/tag/v7.6.9",
-      "creation_time": "2026-10-25T17:26:05Z"
+      "version": "7.7.0",
+      "gitref": "refs/tags/v7.7.0",
+      "url": "https://github.com/PowerShell/PowerShell/releases/tag/v7.7.0",
+      "creation_time": "2026-11-10T20:18:47Z"
     },
     "powerview": {
-      "version": "20260903.052152",
-      "revision": "ea133da24ac9f51879f89a559c3fe575e3d1c801",
-      "url": "https://github.com/aniqfakhrul/powerview.py/commit/ea133da24ac9f51879f89a559c3fe575e3d1c801",
-      "revision_creation_time": "2026-09-03T05:21:52Z"
+      "version": "20261204.045037",
+      "revision": "a1c45954c34dfdaafab018f68f1f6948c1aa95a6",
+      "url": "https://github.com/aniqfakhrul/powerview.py/commit/a1c45954c34dfdaafab018f68f1f6948c1aa95a6",
+      "revision_creation_time": "2026-12-04T04:50:37Z"
+    },
+    "proxmark5": {
+      "version": "20261205.103803",
+      "revision": "fed4cece094914ca82e8bf084a5138fa5dba431d",
+      "url": "https://github.com/RfidResearchGroup/proxmark3/commit/fed4cece094914ca82e8bf084a5138fa5dba431d",
+      "revision_creation_time": "2026-12-05T10:38:03Z"
     },
     "pwndbg": {
       "version": "2026.10.28",
@@ -152,16 +159,22 @@
       "creation_time": "2026-09-06T00:54:20Z"
     },
     "rsactftool": {
-      "version": "20261023.200157",
-      "revision": "4ffadb014df02988a5325e4bfdf15a92f5dcd044",
-      "url": "https://github.com/RsaCtfTool/RsaCtfTool/commit/4ffadb014df02988a5325e4bfdf15a92f5dcd044",
-      "revision_creation_time": "2026-10-23T20:01:57Z"
+      "version": "20261204.171302",
+      "revision": "a51e0470bcfcf1d9c1109484eec78c91f1eccfa9",
+      "url": "https://github.com/RsaCtfTool/RsaCtfTool/commit/a51e0470bcfcf1d9c1109484eec78c91f1eccfa9",
+      "revision_creation_time": "2026-12-04T17:13:02Z"
     },
     "sliver": {
       "version": "1.7.9",
       "gitref": "refs/tags/v1.7.9",
       "url": "https://github.com/BishopFox/sliver/releases/tag/v1.7.9",
       "creation_time": "2026-10-25T20:00:15Z"
+    },
+    "whad": {
+      "version": "20261024.141354",
+      "revision": "e393b819042022698a17b72800fc3b6bdc5ecb28",
+      "url": "https://github.com/whad-team/whad-client/commit/e393b819042022698a17b72800fc3b6bdc5ecb28",
+      "revision_creation_time": "2026-10-24T14:13:54Z"
     }
   }
 }

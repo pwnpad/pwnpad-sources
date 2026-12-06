@@ -1,5 +1,5 @@
 pkgname=rsactftool
-pkgver=1153.85e3485
+pkgver=r713.a51e047
 pkgrel=1
 pkgdesc='RSA tool for ctf - retrieve private key from weak public key and/or uncipher data.'
 arch=('aarch64')

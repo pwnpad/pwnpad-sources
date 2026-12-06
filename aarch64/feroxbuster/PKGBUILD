@@ -2,7 +2,7 @@
 # See COPYING for license details.
 
 pkgname=feroxbuster
-pkgver=v2.13.1
+pkgver=2.14.0
 pkgrel=1
 pkgdesc='A fast, simple, recursive content discovery tool written in Rust.'
 arch=('x86_64' 'aarch64')
@@ -11,8 +11,8 @@ url='https://github.com/epi052/feroxbuster'
 license=('MIT')
 depends=('openssl' 'pkgconf')
 makedepends=('git' 'cargo')
-source=("git+https://github.com/epi052/$pkgname.git#tag=${pkgver}")
-sha512sums=('804f9b31a0c83a00bd7be05cec3f2e19f007f61f706d5e2a65035d7e224a5c8517ae2d81467993cbc16354fd52d2c745f52774568a98e82dae5e995c46296a8c')
+source=("git+https://github.com/epi052/$pkgname.git#tag=v${pkgver}")
+sha512sums=('918081bc91bfd343f3e613a55da6e37a7e768142c1cd2ea0063fa53f195a352e4cb88902bea26185e1a25e9a45719669eb115f736cfacedb730966da0f10b76d')
 
 build() {
   cd $pkgname
